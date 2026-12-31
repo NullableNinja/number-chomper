@@ -2,6 +2,10 @@
 
 A proof-of-concept mobile math arcade game with original Paper-Fu sticker art. Swipe around a grid, eat numbers matching each drill, and evade moving paper pests.
 
+## Play online
+
+[Play Number Chomper on GitHub Pages](https://nullableninja.github.io/number-chomper/).
+
 ## Development
 
 No build or dependencies are required. Serve the `dist` directory using any static HTTP server:
