@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#12453f">
+<meta name="description" content="Swipe, dodge, and chomp your way through a paper-crafted math arcade.">
+<title>Folded Figures</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main class="game" aria-label="Folded Figures math arcade">
+  <header class="hud">
+    <div class="logo" aria-label="Folded Figures"><span>FOLDED</span><span>FIGURES</span></div>
+    <div class="metric life" aria-label="Lives"><span class="metric-label">LIVES</span><span id="lives"></span></div>
+    <div class="metric score"><span class="metric-label">SCORE</span><strong id="score">0</strong></div>
+    <div class="stage"><span class="metric-label">STAGE</span><strong id="level">1</strong></div>
+  </header>
+  <section class="challenge" aria-label="Math challenge">
+    <div class="tape left"></div><div class="tape right"></div>
+    <div id="challengeText">Multiples of 5</div>
+    <div class="challenge-meta"><span id="remaining">10 left</span><span id="streak" class="streak"></span><span id="arcadeLabel">ARCADE</span></div>
+  </section>
+  <div id="board" class="board" role="group" aria-label="Number board. Swipe to move. Tap the current tile to chomp.">
+    <div id="tiles" class="tiles"></div>
+    <div id="actors" class="actors" aria-hidden="true"></div>
+    <div id="fx" class="fx" aria-hidden="true"></div>
+  </div>
+  <div class="status" role="status" aria-live="polite" id="status">Chomp all the matching numbers!</div>
+  <div class="controls">
+    <button id="chomp" class="chomp" aria-label="Chomp current number"><strong>CHOMP!</strong><span id="chompValue">Tap to eat</span></button>
+    <button id="pause" class="pause" aria-label="Pause game"><span aria-hidden="true"></span></button>
+  </div>
+  <div class="bottomline"><span>Swipe to move · Tap to chomp</span><span>Best: <b id="best">0</b></span></div>
+</main>
+<div class="overlay" id="overlay" aria-hidden="true">
+  <section class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
+    <div id="dialogContent"></div>
+  </section>
+</div>
+<template id="actor-template"><div class="actor"><div class="sprite"><div class="css-art"></div></div></div></template>
+<script type="module" src="./app.mjs"></script>
+</body>
+</html>
